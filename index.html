@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WebAPI工具 · 技术支持与隐私政策 | WebAPI Tools · Support &amp; Privacy</title>
+<meta name="description" content="WebAPI工具（WebAPI Tools）技术支持与隐私政策。本应用不收集任何个人数据，所有数据仅保存在您的设备上。">
+<style>
+  :root{
+    --purple-1:#1e1b3f; --purple-2:#423a8e; --indigo:#5e5ce6;
+    --ink:#1d1d1f; --sub:#6e6e73; --line:#e5e5ea; --bg:#f5f5f7; --gold:#f6c750;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+       background:var(--bg);color:var(--ink);line-height:1.75;}
+  header{background:linear-gradient(160deg,var(--purple-1) 0%,var(--purple-2) 100%);
+         color:#fff;text-align:center;padding:56px 20px 48px;}
+  header .star{font-size:34px;color:var(--gold);}
+  header h1{font-size:30px;margin:10px 0 6px;letter-spacing:1px;}
+  header p{color:#c9c6f2;font-size:15px;}
+  nav{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:9;}
+  nav div{max-width:860px;margin:0 auto;display:flex;gap:4px;overflow-x:auto;padding:0 12px;}
+  nav a{display:block;padding:14px 16px;color:var(--sub);text-decoration:none;font-size:15px;white-space:nowrap;}
+  nav a.active,nav a:hover{color:var(--indigo);border-bottom:2px solid var(--indigo);}
+  main{max-width:860px;margin:0 auto;padding:28px 16px 60px;}
+  section{background:#fff;border-radius:16px;padding:30px 28px;margin-bottom:22px;
+          box-shadow:0 1px 4px rgba(20,18,50,.06);}
+  h2{font-size:22px;margin-bottom:6px;}
+  h2 .en{font-size:14px;color:var(--sub);font-weight:normal;margin-left:8px;}
+  .meta{color:var(--sub);font-size:13px;margin-bottom:18px;}
+  h3{font-size:16px;margin:20px 0 8px;color:var(--purple-2);}
+  p,li{font-size:15px;color:#333;}
+  ul,ol{padding-left:22px;margin:8px 0;}
+  li{margin:5px 0;}
+  .highlight{background:#efedfd;border-left:4px solid var(--indigo);border-radius:8px;
+             padding:14px 16px;margin:14px 0;font-size:15px;}
+  .faq dt{font-weight:600;margin-top:14px;}
+  .faq dd{color:var(--sub);margin:4px 0 0 0;}
+  .contact{display:inline-block;margin-top:10px;background:var(--indigo);color:#fff;
+           padding:10px 22px;border-radius:24px;text-decoration:none;font-size:15px;}
+  footer{text-align:center;color:var(--sub);font-size:13px;padding:26px 16px 40px;}
+  .divider{border:none;border-top:1px solid var(--line);margin:26px 0;}
+  @media (max-width:600px){section{padding:22px 18px;} header h1{font-size:24px;}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="star">✦</div>
+  <h1>WebAPI工具 <span style="font-size:18px;font-weight:normal;opacity:.85;">WebAPI Tools</span></h1>
+  <p>金蝶AI星空 企业版 WebAPI 只读查询工具 · Read-only query tool for Kingdee Cloud WebAPI</p>
+</header>
+
+<nav><div>
+  <a href="#support" class="active">技术支持</a>
+  <a href="#privacy">隐私政策</a>
+  <a href="#english">English</a>
+</div></nav>
+
+<main>
+
+<!-- ==================== 技术支持（中文） ==================== -->
+<section id="support">
+  <h2>技术支持 <span class="en">Technical Support</span></h2>
+  <div class="meta">适用于 WebAPI工具 iOS 版（iPhone / iPad）</div>
+
+  <h3>应用简介</h3>
+  <p>「WebAPI工具」是一款连接<strong>金蝶AI星空 企业版</strong> WebAPI 接口的第三方<strong>只读查询</strong>工具，帮助您在手机上随时掌握业务数据：</p>
+  <ul>
+    <li><strong>客户查询</strong>：按客户编码 / 名称模糊或精准搜索，信用状况一目了然；</li>
+    <li><strong>四类单据</strong>：销售订单、发货通知单、销售出库单、应收单一站查询；</li>
+    <li><strong>关联查询</strong>：以客户编码贯穿「销售订单 → 发货通知单 → 销售出库单 → 应收单」完整链路（兼容从销售订单直接下推出库单的路径）；</li>
+    <li><strong>信用状况</strong>：授信额度、应收余额、逾期情况实时查询。</li>
+  </ul>
+  <div class="highlight">本应用为<strong>只读查询</strong>工具，未启用任何保存、提交、审核等写入操作，不会修改您服务器上的任何数据。</div>
+
+  <h3>使用前提</h3>
+  <ul>
+    <li>您需自行持有可用的金蝶AI星空（云星空）企业版服务器，并已获得 WebAPI 访问授权；</li>
+    <li>本应用需要您手动填写服务器地址与账号信息（本应用不内置任何服务器或账号）；</li>
+    <li>服务器地址需为可公网访问的 HTTPS 地址，格式如：<code>https://你的服务器域名/k3cloud/</code>。</li>
+  </ul>
+
+  <h3>常见问题</h3>
+  <dl class="faq">
+    <dt>Q1：登录失败怎么办？</dt>
+    <dd>请依次检查：① 服务器地址是否完整（以 <code>/k3cloud/</code> 结尾）；② 账套 ID（ACCTID）、用户名、密码是否正确；③ 服务器是否允许外部网络访问；④ iPhone「设置 → WebAPI工具 → 无线数据」是否授权了网络。</dd>
+    <dt>Q2：我的数据安全吗？</dt>
+    <dd>安全。所有数据仅保存在您的设备本地，密码存放在 iOS 系统钥匙串（Keychain）中；本应用不接入任何第三方统计、广告或云服务，开发者无法访问您的任何数据（详见下方隐私政策）。</dd>
+    <dt>Q3：应用如何收费？</dt>
+    <dd>应用提供短期免费试用，试用结束后按月的 App Store 订阅收费。订阅可随时在 iPhone「设置 → Apple 账户 → 订阅」中取消，取消后不再续费。</dd>
+    <dt>Q4：支持哪些设备？</dt>
+    <dd>支持 iPhone 与 iPad（含 Mac（Designed for iPad）），需要 iOS 17.6 或更高版本。</dd>
+    <dt>Q5：查询不到数据？</dt>
+    <dd>请确认该账号在金蝶系统中拥有对应单据的查询权限，且单据满足查询条件（如日期范围）。本应用为只读工具，若服务器端未开放 WebAPI 许可，请联系您的金蝶服务商。</dd>
+  </dl>
+
+  <h3>联系我们</h3>
+  <p>如果您在使用中遇到问题或有任何建议，欢迎通过邮件联系我们，我们将在 1–2 个工作日内回复：</p>
+  <!-- ⚠️⚠️ 发布前请把下面两处 llifll@163.com 替换成你的真实邮箱 ⚠️⚠️ -->
+  <a class="contact" href="mailto:llifll@163.com">llifll@163.com</a>
+</section>
+
+<!-- ==================== 隐私政策（中文） ==================== -->
+<section id="privacy">
+  <h2>隐私政策 <span class="en">Privacy Policy</span></h2>
+  <div class="meta">生效日期：2026 年 12 月 27 日 · 最近修订：2026 年 12 月 27 日</div>
+
+  <div class="highlight"><strong>一句话总结：本应用不收集、不存储、不传输您的任何个人数据到开发者或任何第三方。</strong>所有数据仅在您的设备本地处理与保存。</div>
+
+  <h3>1. 我们收集的信息</h3>
+  <p><strong>我们不收集任何个人信息。</strong>本应用：</p>
+  <ul>
+    <li>不要求注册账号，不收集姓名、电话、邮箱、位置、通讯录、照片等任何个人信息；</li>
+    <li>不含任何第三方统计、广告、推送或崩溃收集 SDK；</li>
+    <li>不接入任何开发者自营的服务器或云服务。</li>
+  </ul>
+
+  <h3>2. 存储在设备本地的信息</h3>
+  <p>为提供查询功能，以下信息<strong>仅保存在您的设备本地</strong>，开发者无法访问：</p>
+  <ul>
+    <li><strong>服务器配置</strong>：您填写的服务器地址、账套 ID（是否保留由您在登录页的开关控制）；</li>
+    <li><strong>登录凭据</strong>：您的金蝶用户名与密码，加密保存在 iOS 系统钥匙串（Keychain）中，仅本应用可读取；</li>
+    <li><strong>查询偏好</strong>：您设置的查询条件与界面偏好。</li>
+  </ul>
+  <p>删除应用即会同时清除上述本地数据（钥匙串条目随应用删除而移除）。</p>
+
+  <h3>3. 数据如何传输</h3>
+  <p>本应用仅将您的查询请求<strong>从您的设备直接发送给您自行指定的金蝶AI星空服务器</strong>，并由该服务器原样返回查询结果。整个过程中：</p>
+  <ul>
+    <li>数据不经过开发者的任何服务器；</li>
+    <li>开发者无法接触、存储或分析您查询的任何业务数据；</li>
+    <li>您与金蝶服务器之间的数据传输安全，由您服务器的配置与网络环境决定。</li>
+  </ul>
+
+  <h3>4. 信息共享与披露</h3>
+  <p>由于本应用不收集任何数据，因此<strong>不会与任何第三方共享、出售或披露任何信息</strong>。</p>
+
+  <h3>5. 儿童隐私</h3>
+  <p>本应用面向企业用户，不面向儿童，也不会有意收集儿童的个人信息。</p>
+
+  <h3>6. 您的权利</h3>
+  <p>由于所有数据均保存在您的设备本地，您可以随时通过应用内「设置」页清除已保存的密码与配置，或直接删除应用来彻底移除全部本地数据。</p>
+
+  <h3>7. 隐私政策的变更</h3>
+  <p>如果我们对本隐私政策进行重大变更，将在本页面发布新版本并更新「最近修订」日期。继续使用本应用即表示您接受修订后的政策。</p>
+
+  <h3>8. 联系我们</h3>
+  <p>对本隐私政策有任何疑问，请联系：<a href="mailto:llifll@163.com">llifll@163.com</a></p>
+</section>
+
+<hr class="divider">
+
+<!-- ==================== English ==================== -->
+<section id="english">
+  <h2>Support &amp; Privacy Policy (English)</h2>
+  <div class="meta">WebAPI Tools for iOS (iPhone / iPad)</div>
+
+  <h3>About the App</h3>
+  <p><strong>WebAPI Tools</strong> is a third-party <strong>read-only</strong> query tool for the Kingdee Cloud (AI Star / 金蝶AI星空) Enterprise Edition WebAPI. It lets you check, on the go:</p>
+  <ul>
+    <li><strong>Customers</strong> — fuzzy / exact search by customer code or name, with credit status at a glance;</li>
+    <li><strong>Documents</strong> — sales orders, shipment notices, sales outbound orders and AR (receivable) bills;</li>
+    <li><strong>Linked query</strong> — the full chain "Sales Order → Shipment Notice → Outbound → AR Bill" threaded by customer code;</li>
+    <li><strong>Credit status</strong> — credit limits, AR balances and overdue amounts in real time.</li>
+  </ul>
+  <p>The app is strictly <strong>read-only</strong>: it never writes, submits or approves anything on your server.</p>
+
+  <h3>Support</h3>
+  <ul>
+    <li><strong>Login fails?</strong> Check that the server URL is complete (ends with <code>/k3cloud/</code>), that the account ID / username / password are correct, and that the server is reachable from the internet.</li>
+    <li><strong>Is my data safe?</strong> Yes. Everything stays on your device; passwords are stored in the iOS Keychain. No third-party analytics, ads or cloud services are embedded.</li>
+    <li><strong>Pricing?</strong> The app offers a short free trial, then a monthly App Store subscription. Cancel anytime in Settings → Apple Account → Subscriptions.</li>
+    <li><strong>Requirements?</strong> iOS 17.6 or later; iPhone, iPad and Mac (Designed for iPad).</li>
+  </ul>
+  <p>Contact us: <a href="mailto:llifll@163.com">llifll@163.com</a> (we reply within 1–2 business days).</p>
+
+  <h3>Privacy Policy</h3>
+  <p><em>Effective date: December 27, 2026</em></p>
+  <div class="highlight"><strong>In short: this app does not collect, store or transmit any of your personal data to the developer or any third party.</strong> All data is processed and stored locally on your device only.</div>
+  <ul>
+    <li><strong>No data collection.</strong> No account registration, no name / phone / email / location / contacts / photos, no third-party analytics, advertising or push SDKs, no developer-operated servers.</li>
+    <li><strong>Local storage only.</strong> The server URL, account ID, Kingdee username &amp; password (encrypted in the iOS Keychain) and query preferences are stored only on your device. Deleting the app removes this data.</li>
+    <li><strong>Direct connection.</strong> Query requests go directly from your device to the Kingdee server you specify. The developer never sees, stores or analyzes your business data.</li>
+    <li><strong>No sharing.</strong> Since no data is collected, nothing is ever shared with, sold to or disclosed to third parties.</li>
+    <li><strong>Children.</strong> The app is intended for business users and does not knowingly collect children's data.</li>
+    <li><strong>Changes.</strong> Material changes will be published on this page with an updated revision date.</li>
+  </ul>
+  <p>Contact: <a href="mailto:llifll@163.com">llifll@163.com</a></p>
+</section>
+
+</main>
+
+<footer>
+  © 2026 Louis Lee · WebAPI工具 WebAPI Tools · 本应用为金蝶AI星空企业版 WebAPI 的第三方只读查询工具<br>
+  This app is an independent third-party read-only client for Kingdee Cloud WebAPI. Kingdee and 金蝶云星空 are trademarks of their respective owners.
+</footer>
+
+<script>
+  // 导航高亮
+  document.querySelectorAll('nav a').forEach(function(a){
+    a.addEventListener('click',function(){
+      document.querySelectorAll('nav a').forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+</script>
+</body>
+</html>
